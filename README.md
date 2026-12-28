@@ -1,6 +1,3 @@
-blob:https://cr.m365copilotapp.svc.cloud.microsoft/85dc4746-19ee-4a2d-a0db-e3a28777af88
-blob:https://cr.m365copilotapp.svc.cloud.microsoft/ca086a35-a7cb-49e2-a921-5e1c2e8e48ab
-
 # Mulligan ⛳
 
 **Your swing. Your body. Your best game.**
@@ -78,6 +75,64 @@ Potential metrics include:
 ## How Mulligan Would Work
 
 Mulligan's signature experience is a **personalized digital skeleton that overlays the golfer in real time**, guiding them into the intended positions for a chosen swing.
+
+## 📚 Scientific Research & AI Training Resources
+
+Mulligan is being developed using research in golf biomechanics,
+physics, computer vision, and motor learning.
+
+### 🧬 Golf Biomechanics Research
+
+- [Golf Swing Biomechanics: Systematic Review (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9227529/)
+- [Motor Learning in Golf: Systematic Review (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10899359/)
+- [Ground Reaction Forces and Golf Swing Performance (2026)](https://pubmed.ncbi.nlm.nih.gov/41653371/)
+- [Biomechanics of Different Golf Clubs (2025)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0331051)
+- [Foot-Ground Interaction and Clubhead Speed (2026)](https://doi.org/10.3389/fspor.2026.1790645)
+
+### ⚙️ Golf Swing Physics
+
+- [Golf Ball Launch Speed, Angle, and Spin](https://doi.org/10.1088/1361-6404/aadda8)
+- [Clubhead Kinematics and Ball Flight](https://doi.org/10.1080/14763141.2013.772225)
+- [Clubface Angle and Swing Path Research](https://www.mdpi.com/2504-3900/2/6/249)
+- [3D Golf Clubhead and Ball Impact Models](https://doi.org/10.1007/s12283-024-00456-6)
+
+### 🤖 AI Training Datasets
+
+- [GolfDB - Golf Swing Video Dataset](https://github.com/wmcnally/golfdb)
+- [GolfPose - 2D/3D Golf Skeleton Tracking](https://github.com/MingHanLee/GolfPose)
+- [CaddieSet - Golf Swing and Ball Flight Dataset](https://github.com/damilab/CaddieSet)
+- [MultiSenseGolf - Multimodal Golf Swing Dataset](https://github.com/Oh-Minwoo/MultiSenseGolf)
+
+### 🎥 Open Golf Swing Video Resources
+
+- [Wikimedia Commons - Golf Videos](https://commons.wikimedia.org/wiki/Category:Videos_of_golf)
+- [Wikimedia Commons - Golf Swing Images](https://commons.wikimedia.org/wiki/Category:Swing_%28golf%29)
+- [Slow-Motion Golf Swing Video (2021)](https://commons.wikimedia.org/wiki/File:Manpracticinggolfswing-slowmotion-2021-3-24.webm)
+- [Slow-Motion Golf Swing Video (2023)](https://en.wikipedia.org/wiki/File:Golf_swing_practice_-_Kanagawa_-_slow_motion_-_2023_June_13.webm)
+- [Slow-Motion Golf Swing Video (2026)](https://commons.wikimedia.org/wiki/File:Suvichaya_Vinijchaitham_Golf_Swing_Slow_Mo_2026.webm)
+
+### 🦴 Mulligan Biomechanics Engine
+
+The Mulligan Alignment Engine is designed to:
+
+1. Scan and measure a golfer's body proportions.
+2. Generate a personalized digital skeleton.
+3. Calculate joint angles and body alignment.
+4. Establish individualized swing-position targets.
+5. Compare live camera measurements against target ranges.
+6. Provide red/green positioning feedback.
+7. Reinforce proper movements through repetition.
+
+**Development Files:**
+
+- `Mulligan_Alignment_Implementation_Guide.md`
+- `mulligan_alignment_rules_v0.1.json`
+
+**Status:** Research and prototype development.
+
+**Note:** Research publications and publicly accessible datasets
+may have separate licensing restrictions. Training permissions
+must be verified before incorporating third-party materials.
 
 ### 1. Scan and Calibrate Your Body
 - Position the phone camera as instructed and stand in view for a guided scan.
