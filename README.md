@@ -74,12 +74,40 @@ Potential metrics include:
 
 ## How Mulligan Would Work
 
-1. **Create a golfer profile.** Enter handedness, experience level, goals, and relevant movement preferences.
-2. **Choose a club and scenario.** Select a driver at the tee, a wedge from the rough, a putt, or another practice context.
-3. **Record a swing.** Capture a clear video with recommended camera placement.
-4. **Review analysis.** See motion overlays, confidence indicators, and the highest-priority coaching cue.
-5. **Practice a drill.** Repeat the movement with focused feedback.
-6. **Measure progress.** Compare sessions and monitor consistency over time.
+Mulligan's signature experience is a **personalized digital skeleton that overlays the golfer in real time**, guiding them into the intended positions for a chosen swing.
+
+### 1. Scan and Calibrate Your Body
+- Position the phone camera as instructed and stand in view for a guided scan.
+- Place a **standard golf ball** in the camera view as a known-size reference (approximately **42.67 mm in diameter**). The app uses its apparent size to help calibrate scale.
+- Capture multiple views or guided poses to estimate the golfer's height, arm lengths, shoulder width, and other relevant proportions.
+- Review and correct measurements when necessary. A golf ball provides a scale reference but **does not by itself guarantee accurate 3D body measurements**; camera perspective, ball placement, and depth must be accounted for.
+
+### 2. Build Your Digital Skeleton
+- Generate a personalized skeletal model from estimated joint landmarks and body proportions.
+- Map shoulders, elbows, wrists, hips, knees, and other key joints.
+- Create a recommended range of positions for the golfer's body, selected club, and swing phase, rather than assuming one universal perfect pose.
+
+### 3. Choose a Swing to Practice
+- Select a club and a specific movement, such as driver address, iron takeaway, top of backswing, impact setup, or putting alignment.
+- Mulligan displays the target skeletal position as an **overlay aligned with the live camera image** of the golfer.
+
+### 4. Adjust Until the Skeleton Turns Green
+- As the golfer moves, the app compares tracked joints with the personalized target positions.
+- **Red** indicates a joint or body segment is outside the target range.
+- **Green** indicates the joint or segment is aligned within the selected tolerance.
+- Simple prompts guide the next adjustment: **“Move elbows inward,” “Rotate shoulders slightly,”** or **“Shift weight toward lead foot.”**
+- For example, if the elbows are too far apart at address, the elbow indicators appear red. As the golfer brings them into the recommended range, they turn green.
+- The app should show *how far* a position differs, using estimated angles or distances when camera calibration and tracking confidence permit. If tracking is uncertain, display **“Reposition camera”** instead of misleading red/green feedback.
+
+### 5. Repeat and Build Muscle Memory
+- Hold the correct position briefly, then repeat the movement for a guided set of repetitions.
+- Progress from static positions to slow-motion transitions and eventually full swings.
+- Record how often the golfer reaches target ranges, and whether they can reproduce the movement without visual prompts.
+- Gradually reduce guidance as consistency improves, reinforcing skills that transfer to the course.
+
+**Example coaching session:** Select **7-iron → Address position**. Mulligan overlays your personalized skeleton on the camera feed. Your elbows appear red, and the prompt says **“Move elbows inward.”** You adjust until both indicators turn green, hold the position, then repeat for the next rep.
+
+> **Technical note:** Accurate live overlays require stable camera positioning, reliable pose tracking, and calibration. Static-position guidance is a practical first milestone; full-speed swing feedback will require higher frame rates and more sophisticated motion estimation.
 
 ## Design Principles
 
@@ -93,18 +121,18 @@ Potential metrics include:
 ## Suggested MVP Roadmap
 
 ### Phase 1: Swing Capture and Feedback
-- Golfer profiles and club selection
-- Video recording/import and swing playback
-- Pose landmarks and basic swing-phase detection
-- Side-by-side comparisons and session history
+- Guided body scan with golf-ball scale reference and measurement review
+- Personalized digital skeleton and camera-aligned overlay
+- Club and static swing-position selection
+- Real-time red/green joint-alignment cues with tracking-confidence checks
 
 ### Phase 2: Personalized Practice
-- Club-specific drills and coaching cues
-- Repetition tracking and consistency trends
-- Personalized goals and progress dashboard
+- Club-specific target poses, movement prompts, and adjustable tolerances
+- Guided holds, repetitions, and slow-motion transitions
+- Alignment consistency trends and progress dashboard
 
 ### Phase 3: Physics and Course Intelligence
-- Calibrated motion estimates and optional launch-monitor integrations
+- Full-speed swing tracking, calibrated motion estimates, and optional launch-monitor integrations
 - Shot and lie scenario simulations
 - Practice recommendations informed by on-course results
 
@@ -129,6 +157,7 @@ Mulligan succeeds when a golfer can understand a specific swing issue, complete 
 
 Mulligan is built around the belief that progress comes from understanding your own swing and repeating the right movements with useful feedback, until confidence and consistency become second nature.
 
----
 
-*Project: Mulligan | AI Golf Coaching App*
+
+
+
