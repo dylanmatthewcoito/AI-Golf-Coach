@@ -1,3 +1,6 @@
+blob:https://cr.m365copilotapp.svc.cloud.microsoft/85dc4746-19ee-4a2d-a0db-e3a28777af88
+blob:https://cr.m365copilotapp.svc.cloud.microsoft/ca086a35-a7cb-49e2-a921-5e1c2e8e48ab
+
 # Mulligan ⛳
 
 **Your swing. Your body. Your best game.**
